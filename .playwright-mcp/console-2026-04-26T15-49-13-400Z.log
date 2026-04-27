@@ -1,0 +1,34 @@
+[      96ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5180/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=0b6f8a7a:21608
+[     205ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://127.0.0.1:5180/node_modules/.vite/deps/react-router-dom.js?v=0b6f8a7a:4435
+[     205ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://127.0.0.1:5180/node_modules/.vite/deps/react-router-dom.js?v=0b6f8a7a:4435
+[   97970ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8011/api/health @ http://127.0.0.1:5180/src/lib/apiClient.ts:33
+[   97976ms] [INFO] [Julien.IA API] POST http://127.0.0.1:8011/api/cases @ http://127.0.0.1:5180/src/lib/apiClient.ts:33
+[   97983ms] [INFO] [Julien.IA] Démarrage analyse pour 20260426-115051-nouvelle-analyse-926d5e: 1 fichier(s), texte=false @ http://127.0.0.1:5180/src/features/workbench/WorkbenchPage.tsx:120
+[   97983ms] [INFO] [Julien.IA API] POST http://127.0.0.1:8011/api/cases/20260426-115051-nouvelle-analyse-926d5e/documents @ http://127.0.0.1:5180/src/lib/apiClient.ts:33
+[   98012ms] [INFO] [Julien.IA API] POST http://127.0.0.1:8011/api/cases/20260426-115051-nouvelle-analyse-926d5e/analysis/start @ http://127.0.0.1:5180/src/lib/apiClient.ts:33
+[   98026ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8011/api/cases/20260426-115051-nouvelle-analyse-926d5e/analysis/status @ http://127.0.0.1:5180/src/lib/apiClient.ts:33
+[   99040ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8011/api/cases/20260426-115051-nouvelle-analyse-926d5e/analysis/status @ http://127.0.0.1:5180/src/lib/apiClient.ts:33
+[  100056ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8011/api/cases/20260426-115051-nouvelle-analyse-926d5e/analysis/status @ http://127.0.0.1:5180/src/lib/apiClient.ts:33
+[  100077ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8011/api/cases/20260426-115051-nouvelle-analyse-926d5e/results @ http://127.0.0.1:5180/src/lib/apiClient.ts:33
+[  100077ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8011/api/cases/20260426-115051-nouvelle-analyse-926d5e/exports @ http://127.0.0.1:5180/src/lib/apiClient.ts:33
+[  197561ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:5180/@vite/client:963
+[  199583ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5180/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5180/@vite/client:1034
+[  202606ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5180/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5180/@vite/client:1034
+[  205666ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5180/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5180/@vite/client:1034
+[  208707ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5180/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5180/@vite/client:1034
+[  211742ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5180/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5180/@vite/client:1034
+[  214761ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5180/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5180/@vite/client:1034
+[  217796ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5180/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5180/@vite/client:1034
+[  220830ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5180/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5180/@vite/client:1034
+[  223865ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5180/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5180/@vite/client:1034
+[  226930ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5180/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5180/@vite/client:1034
+[  229996ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5180/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5180/@vite/client:1034
+[  233051ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5180/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5180/@vite/client:1034
+[  236109ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5180/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5180/@vite/client:1034
+[  239152ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5180/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5180/@vite/client:1034
+[  242208ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5180/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=0b6f8a7a:21608
+[  242240ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8011/api/cases/20260426-115051-nouvelle-analyse-926d5e/analysis/status @ http://127.0.0.1:5180/src/lib/apiClient.ts:33
+[  242240ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://127.0.0.1:5180/node_modules/.vite/deps/react-router-dom.js?v=0b6f8a7a:4435
+[  242240ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://127.0.0.1:5180/node_modules/.vite/deps/react-router-dom.js?v=0b6f8a7a:4435
+[  242259ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8011/api/cases/20260426-115051-nouvelle-analyse-926d5e/results @ http://127.0.0.1:5180/src/lib/apiClient.ts:33
+[  242260ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8011/api/cases/20260426-115051-nouvelle-analyse-926d5e/exports @ http://127.0.0.1:5180/src/lib/apiClient.ts:33

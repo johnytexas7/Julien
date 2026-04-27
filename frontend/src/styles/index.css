@@ -1,0 +1,329 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  background: #181817;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #181817;
+  color: #f0ede4;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(217, 133, 85, 0.32);
+}
+
+.surface {
+  border: 1px solid rgba(240, 237, 228, 0.08);
+  background: rgba(45, 44, 40, 0.72);
+  box-shadow: 0 18px 70px rgba(0, 0, 0, 0.18);
+}
+
+.field {
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid rgba(240, 237, 228, 0.1);
+  background: rgba(24, 24, 23, 0.72);
+  color: #f0ede4;
+  outline: none;
+  transition: border-color 160ms ease, background 160ms ease;
+}
+
+.field:focus {
+  border-color: rgba(217, 133, 85, 0.72);
+  background: rgba(24, 24, 23, 0.94);
+}
+
+.app-scene {
+  transform-origin: 50% 22%;
+  transition:
+    transform 720ms cubic-bezier(0.2, 0.88, 0.28, 1),
+    opacity 720ms cubic-bezier(0.2, 0.88, 0.28, 1),
+    filter 720ms cubic-bezier(0.2, 0.88, 0.28, 1);
+}
+
+.app-scene[data-splash-phase="build"] {
+  transform: scale(0.982) rotate(0.9deg);
+  opacity: 0.54;
+  filter: blur(8px) saturate(0.82);
+}
+
+.app-scene[data-splash-phase="hold"] {
+  transform: scale(0.986) rotate(0.58deg);
+  opacity: 0.64;
+  filter: blur(6px) saturate(0.88);
+}
+
+.app-scene[data-splash-phase="spin"] {
+  transform: scale(0.992) rotate(0.32deg);
+  opacity: 0.78;
+  filter: blur(3px) saturate(0.95);
+}
+
+.app-scene[data-splash-phase="reveal"],
+.app-scene[data-splash-phase="reduced"],
+.app-scene[data-splash-phase="idle"] {
+  transform: none;
+  opacity: 1;
+  filter: none;
+}
+
+.wind-loader {
+  animation: wind-spin 2.8s linear infinite;
+  transform-origin: center;
+}
+
+@keyframes wind-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.splash-screen {
+  --splash-duration: 4600ms;
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 50% 45%, rgba(217, 133, 85, 0.12), transparent min(27rem, 66vw)),
+    radial-gradient(circle at 50% 54%, rgba(240, 237, 228, 0.045), transparent min(17rem, 48vw)),
+    #181817;
+}
+
+.splash-lockup {
+  display: grid;
+  place-items: center;
+  gap: 0;
+  transform-origin: 50% 34%;
+  transition:
+    transform 760ms cubic-bezier(0.2, 0.88, 0.28, 1),
+    opacity 760ms cubic-bezier(0.2, 0.88, 0.28, 1);
+}
+
+.splash-screen[data-phase="reveal"] {
+  opacity: 0;
+  transition: opacity 760ms cubic-bezier(0.22, 0.88, 0.28, 1);
+}
+
+.splash-screen[data-phase="reveal"] .splash-lockup {
+  transform: translateY(-0.7rem) scale(0.92);
+  opacity: 0;
+}
+
+.splash-vector {
+  width: clamp(6.4rem, 16vw, 8.6rem);
+  height: auto;
+  overflow: visible;
+  opacity: 1;
+  transform: translateY(0);
+  filter: drop-shadow(0 0 22px rgba(217, 133, 85, 0.2));
+  will-change: transform, opacity;
+}
+
+.splash-anchor {
+  fill: rgba(217, 133, 85, 0.92);
+  opacity: 0.92;
+  filter: drop-shadow(0 0 16px rgba(217, 133, 85, 0.36));
+}
+
+.splash-foot,
+.splash-stem,
+.splash-blade-arm,
+.splash-blade-loop {
+  fill: none;
+  stroke: #f0ede4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 7.5;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  vector-effect: non-scaling-stroke;
+}
+
+.splash-foot {
+  animation: splash-draw 540ms cubic-bezier(0.2, 0.88, 0.28, 1) forwards;
+}
+
+.splash-stem {
+  animation: splash-draw 580ms cubic-bezier(0.2, 0.88, 0.28, 1) 120ms forwards;
+}
+
+.splash-rotor-group {
+  transform-box: fill-box;
+  transform-origin: 50% 50%;
+  animation: splash-rotor-spin var(--splash-duration) cubic-bezier(0.24, 0.78, 0.28, 1) forwards;
+}
+
+.splash-blade {
+  transform-box: fill-box;
+  transform-origin: 80px 80px;
+  transform: rotate(var(--blade-rotation)) scale(0.78);
+  opacity: 0;
+  animation: splash-bloom 860ms cubic-bezier(0.16, 1, 0.3, 1) 260ms forwards;
+}
+
+.splash-blade-arm {
+  animation: splash-draw 620ms cubic-bezier(0.2, 0.88, 0.28, 1) 200ms forwards;
+}
+
+.splash-blade-loop {
+  stroke: #d98555;
+  animation: splash-draw 720ms cubic-bezier(0.2, 0.88, 0.28, 1) 340ms forwards;
+}
+
+.splash-rotor {
+  fill: #181817;
+  stroke: #f0ede4;
+  stroke-width: 6;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: splash-core-pop 560ms cubic-bezier(0.16, 1, 0.3, 1) 180ms both;
+}
+
+.splash-rotor-core {
+  fill: #d98555;
+  animation: splash-core-pop 520ms cubic-bezier(0.16, 1, 0.3, 1) 260ms both;
+}
+
+.splash-screen[data-phase="hold"] .splash-vector,
+.splash-screen[data-phase="reduced"] .splash-vector {
+  transform: scale(1.02);
+}
+
+.splash-screen[data-phase="spin"] .splash-vector {
+  transform: scale(1.015);
+}
+
+.splash-screen[data-reduced-motion="true"] .splash-lockup,
+.splash-screen[data-reduced-motion="true"] .splash-vector,
+.splash-screen[data-reduced-motion="true"] .splash-rotor-group,
+.splash-screen[data-reduced-motion="true"] .splash-foot,
+.splash-screen[data-reduced-motion="true"] .splash-stem,
+.splash-screen[data-reduced-motion="true"] .splash-blade,
+.splash-screen[data-reduced-motion="true"] .splash-blade-arm,
+.splash-screen[data-reduced-motion="true"] .splash-blade-loop,
+.splash-screen[data-reduced-motion="true"] .splash-rotor,
+.splash-screen[data-reduced-motion="true"] .splash-rotor-core {
+  transition: none;
+  animation: none;
+}
+
+.splash-screen[data-reduced-motion="true"] .splash-vector,
+.splash-screen[data-reduced-motion="true"] .splash-anchor,
+.splash-screen[data-reduced-motion="true"] .splash-blade,
+.splash-screen[data-reduced-motion="true"] .splash-rotor,
+.splash-screen[data-reduced-motion="true"] .splash-rotor-core {
+  opacity: 1;
+  transform: none;
+}
+
+.splash-screen[data-reduced-motion="true"] .splash-foot,
+.splash-screen[data-reduced-motion="true"] .splash-stem,
+.splash-screen[data-reduced-motion="true"] .splash-blade-arm,
+.splash-screen[data-reduced-motion="true"] .splash-blade-loop {
+  stroke-dashoffset: 0;
+}
+
+@keyframes splash-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes splash-bloom {
+  from {
+    opacity: 0;
+    transform: rotate(var(--blade-rotation)) scale(0.78);
+  }
+  to {
+    opacity: 1;
+    transform: rotate(var(--blade-rotation)) scale(1);
+  }
+}
+
+@keyframes splash-core-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.42);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes splash-rotor-spin {
+  0%,
+  42% {
+    transform: rotate(0deg);
+  }
+  83% {
+    transform: rotate(275deg);
+  }
+  100% {
+    transform: rotate(330deg) scale(0.94);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wind-loader {
+    animation: none;
+  }
+
+  .splash-screen {
+    --splash-duration: 4600ms;
+  }
+
+  .splash-lockup,
+  .splash-vector,
+  .splash-rotor-group,
+  .splash-foot,
+  .splash-stem,
+  .splash-blade,
+  .splash-blade-arm,
+  .splash-blade-loop,
+  .splash-rotor,
+  .splash-rotor-core {
+    transition: none;
+    animation: none;
+  }
+
+  .splash-vector,
+  .splash-anchor,
+  .splash-blade,
+  .splash-rotor,
+  .splash-rotor-core {
+    opacity: 1;
+    transform: none;
+  }
+
+  .splash-foot,
+  .splash-stem,
+  .splash-blade-arm,
+  .splash-blade-loop {
+    stroke-dashoffset: 0;
+  }
+}

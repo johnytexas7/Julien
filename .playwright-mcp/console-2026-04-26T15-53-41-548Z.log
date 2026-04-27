@@ -1,0 +1,13 @@
+[      91ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5180/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=0b6f8a7a:21608
+[     186ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://127.0.0.1:5180/node_modules/.vite/deps/react-router-dom.js?v=0b6f8a7a:4435
+[     186ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://127.0.0.1:5180/node_modules/.vite/deps/react-router-dom.js?v=0b6f8a7a:4435
+[  104658ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8011/api/health @ http://127.0.0.1:5180/src/lib/apiClient.ts:33
+[  104663ms] [INFO] [Julien.IA API] POST http://127.0.0.1:8011/api/cases @ http://127.0.0.1:5180/src/lib/apiClient.ts:33
+[  104670ms] [INFO] [Julien.IA] Démarrage analyse pour 20260426-115526-nouvelle-analyse-e852bb: 1 fichier(s), texte=false @ http://127.0.0.1:5180/src/features/workbench/WorkbenchPage.tsx:120
+[  104670ms] [INFO] [Julien.IA API] POST http://127.0.0.1:8011/api/cases/20260426-115526-nouvelle-analyse-e852bb/documents @ http://127.0.0.1:5180/src/lib/apiClient.ts:33
+[  104700ms] [INFO] [Julien.IA API] POST http://127.0.0.1:8011/api/cases/20260426-115526-nouvelle-analyse-e852bb/analysis/start @ http://127.0.0.1:5180/src/lib/apiClient.ts:33
+[  104712ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8011/api/cases/20260426-115526-nouvelle-analyse-e852bb/analysis/status @ http://127.0.0.1:5180/src/lib/apiClient.ts:33
+[  105728ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8011/api/cases/20260426-115526-nouvelle-analyse-e852bb/analysis/status @ http://127.0.0.1:5180/src/lib/apiClient.ts:33
+[  106745ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8011/api/cases/20260426-115526-nouvelle-analyse-e852bb/analysis/status @ http://127.0.0.1:5180/src/lib/apiClient.ts:33
+[  106765ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8011/api/cases/20260426-115526-nouvelle-analyse-e852bb/results @ http://127.0.0.1:5180/src/lib/apiClient.ts:33
+[  106766ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8011/api/cases/20260426-115526-nouvelle-analyse-e852bb/exports @ http://127.0.0.1:5180/src/lib/apiClient.ts:33

@@ -1,0 +1,107 @@
+- generic [ref=e2]:
+  - generic [ref=e4]:
+    - complementary [ref=e5]:
+      - generic [ref=e6]:
+        - link [ref=e7] [cursor=pointer]:
+          - /url: /
+          - img [ref=e9]
+          - generic [ref=e16]: Julien.IA
+        - img [ref=e17]
+      - navigation [ref=e20]:
+        - link [ref=e21] [cursor=pointer]:
+          - /url: /cases/new
+          - img [ref=e22]
+          - text: Nouvelle analyse
+        - link [ref=e23] [cursor=pointer]:
+          - /url: /#results
+          - img [ref=e24]
+          - text: Résultats
+        - link [ref=e27] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e28]
+          - text: Paramètres IA
+        - link [ref=e29] [cursor=pointer]:
+          - /url: /#exports
+          - img [ref=e30]
+          - text: Exports
+      - generic [ref=e34]:
+        - paragraph [ref=e35]: Workflow essentiel
+        - paragraph [ref=e36]: Documents, analyse, résultats, export.
+    - main [ref=e37]:
+      - generic [ref=e38]:
+        - generic [ref=e39]:
+          - generic [ref=e40]: Agent documentaire local
+          - generic [ref=e41]: "API locale : 127.0.0.1:8000"
+        - generic [ref=e42]:
+          - generic [ref=e44]:
+            - generic [ref=e45]:
+              - img [ref=e47]
+              - generic [ref=e54]: Analyseur local d’appels d’offres
+            - heading [level=1] [ref=e55]: Julien.IA
+            - paragraph [ref=e56]: Déposez les documents, lancez l’analyse, lisez les livrables pertinents, puis exportez.
+          - generic [ref=e57]:
+            - generic [ref=e58]:
+              - generic [ref=e59]:
+                - generic [ref=e60]:
+                  - paragraph [ref=e61]: Étape 1
+                  - heading [level=2] [ref=e62]: Documents
+                - paragraph [ref=e63]: 0 élément(s)
+              - generic [ref=e64]:
+                - generic [ref=e65]: Nom de l'analyse
+                - textbox [ref=e66]:
+                  - /placeholder: AO - Services 2026
+              - generic [ref=e68] [cursor=pointer]:
+                - img [ref=e69]
+                - paragraph [ref=e72]: Déposer les documents
+                - paragraph [ref=e73]: PDF, DOCX, XLSX, CSV, TXT, ZIP ou texte brut.
+              - textbox [ref=e74]:
+                - /placeholder: Texte brut optionnel, extrait, addenda ou note de contexte.
+              - paragraph [ref=e75]: Aucun document déposé.
+            - generic [ref=e76]:
+              - generic [ref=e77]:
+                - paragraph [ref=e78]: Étape 2
+                - heading [level=2] [ref=e79]: Analyse
+              - generic [ref=e80]:
+                - img [ref=e82]
+                - paragraph [ref=e90]: 0%
+                - paragraph [ref=e91]: Prêt à lancer l’analyse.
+              - generic [ref=e92]:
+                - paragraph [ref=e93]: "Documents lus: 0 / 0"
+                - paragraph [ref=e94]: "Étape en cours: Préparation"
+              - button [ref=e95] [cursor=pointer]:
+                - img [ref=e96]
+                - text: Analyser les documents
+          - generic [ref=e98]:
+            - generic [ref=e100]:
+              - paragraph [ref=e101]: Étape 3
+              - heading [level=2] [ref=e102]: Résultats
+            - generic [ref=e104]:
+              - img [ref=e106]
+              - heading [level=3] [ref=e113]: Aucun résultat pour l’instant
+              - generic [ref=e114]: Lancez l’analyse pour afficher le rapport essentiel, le rapport détaillé et la soumission.
+          - generic [ref=e115]:
+            - generic [ref=e116]:
+              - paragraph [ref=e117]: Étape 4
+              - heading [level=2] [ref=e118]: Export
+            - generic [ref=e119]:
+              - button [disabled] [ref=e120]:
+                - img [ref=e121]
+                - text: DOCX
+              - button [disabled] [ref=e125]:
+                - img [ref=e126]
+                - text: PDF
+              - button [disabled] [ref=e129]:
+                - img [ref=e130]
+                - text: TXT
+              - button [disabled] [ref=e133]:
+                - img [ref=e134]
+                - text: JSON
+              - button [disabled] [ref=e139]:
+                - img [ref=e140]
+                - text: ZIP
+  - status [ref=e144]:
+    - generic [ref=e145]: Ouverture de Julien.IA
+    - generic [ref=e146]:
+      - generic [ref=e147]: J
+      - generic [ref=e148]: J
+      - generic [ref=e149]: J

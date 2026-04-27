@@ -1,0 +1,29 @@
+APPEL D'OFFRES - Services de maintenance informatique
+
+Donneur d'ouvrage: Ville Exemple
+Lieu: Montreal
+Date limite de depot: 2026-06-15 14:00
+
+Portee des travaux:
+Le fournisseur devra assurer la maintenance preventive et corrective des postes de travail, serveurs et equipements reseau.
+
+Exigences obligatoires:
+- Fournir une attestation d'assurance responsabilite civile de 2 000 000 CAD.
+- Demontrer au moins cinq annees d'experience pertinente.
+- Fournir trois references clients.
+- Respecter les exigences de sante et securite applicables.
+
+Criteres d'evaluation:
+- Prix: 40 points.
+- Experience de l'equipe: 25 points.
+- Methodologie: 25 points.
+- Delais de prise en charge: 10 points.
+
+Documents a fournir:
+- Formulaire de soumission signe.
+- Preuve d'assurance.
+- CV des ressources proposees.
+- Calendrier preliminaire.
+
+Penalites:
+Des penalites peuvent s'appliquer en cas de retard de service critique.

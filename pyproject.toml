@@ -1,0 +1,43 @@
+[project]
+name = "julien-ia"
+version = "0.1.0"
+description = "Backend local pour l'agent documentaire Julien.IA"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.7,<3",
+    "python-docx>=1.1,<2",
+    "openpyxl>=3.1,<4",
+    "pypdf>=4,<6",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8,<9",
+]
+ai = [
+    "httpx>=0.27,<1",
+    "openai>=1.0,<3",
+]
+api = [
+    "fastapi>=0.115,<1",
+    "httpx>=0.27,<1",
+    "python-multipart>=0.0.9,<1",
+    "uvicorn[standard]>=0.30,<1",
+]
+export = [
+    "reportlab>=4,<5",
+]
+
+[project.scripts]
+julien-ia = "julien_ia.cli:main"
+julien-ia-api = "julien_ia.api.app:run"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"

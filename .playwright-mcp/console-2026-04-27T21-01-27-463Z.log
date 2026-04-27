@@ -1,0 +1,161 @@
+[    1141ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:4173/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=41899178:21608
+[    1151ms] [INFO] [Julien.IA API] VITE_API_BASE_URL absent; fallback vers http://127.0.0.1:8000. @ http://127.0.0.1:4173/src/lib/apiClient.ts:20
+[    1223ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[    1224ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://127.0.0.1:4173/node_modules/.vite/deps/react-router-dom.js?v=41899178:4435
+[    1224ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://127.0.0.1:4173/node_modules/.vite/deps/react-router-dom.js?v=41899178:4435
+[   11239ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[   21248ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[   31259ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[   41268ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[   51277ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[   54014ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:4173/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=41899178:21608
+[   54021ms] [INFO] [Julien.IA API] VITE_API_BASE_URL absent; fallback vers http://127.0.0.1:8000. @ http://127.0.0.1:4173/src/lib/apiClient.ts:20
+[   54057ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[   54058ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://127.0.0.1:4173/node_modules/.vite/deps/react-router-dom.js?v=41899178:4435
+[   54058ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://127.0.0.1:4173/node_modules/.vite/deps/react-router-dom.js?v=41899178:4435
+[   61002ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:4173/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=41899178:21608
+[   61008ms] [INFO] [Julien.IA API] VITE_API_BASE_URL absent; fallback vers http://127.0.0.1:8000. @ http://127.0.0.1:4173/src/lib/apiClient.ts:20
+[   61027ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[   61027ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://127.0.0.1:4173/node_modules/.vite/deps/react-router-dom.js?v=41899178:4435
+[   61027ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://127.0.0.1:4173/node_modules/.vite/deps/react-router-dom.js?v=41899178:4435
+[   71040ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[   81052ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[   91069ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  101082ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  111094ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  121104ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  131119ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  134939ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:4173/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=41899178:21608
+[  134948ms] [INFO] [Julien.IA API] VITE_API_BASE_URL absent; fallback vers http://127.0.0.1:8000. @ http://127.0.0.1:4173/src/lib/apiClient.ts:20
+[  134966ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  134967ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://127.0.0.1:4173/node_modules/.vite/deps/react-router-dom.js?v=41899178:4435
+[  134967ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://127.0.0.1:4173/node_modules/.vite/deps/react-router-dom.js?v=41899178:4435
+[  140201ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:4173/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=41899178:21608
+[  140207ms] [INFO] [Julien.IA API] VITE_API_BASE_URL absent; fallback vers http://127.0.0.1:8000. @ http://127.0.0.1:4173/src/lib/apiClient.ts:20
+[  140225ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  140225ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://127.0.0.1:4173/node_modules/.vite/deps/react-router-dom.js?v=41899178:4435
+[  140225ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://127.0.0.1:4173/node_modules/.vite/deps/react-router-dom.js?v=41899178:4435
+[  150233ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  160254ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  170273ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  180285ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  190298ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  200316ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  210329ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  220342ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  230358ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  240370ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  243582ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:4173/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=41899178:21608
+[  243589ms] [INFO] [Julien.IA API] VITE_API_BASE_URL absent; fallback vers http://127.0.0.1:8000. @ http://127.0.0.1:4173/src/lib/apiClient.ts:20
+[  243608ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  243609ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://127.0.0.1:4173/node_modules/.vite/deps/react-router-dom.js?v=41899178:4435
+[  243609ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://127.0.0.1:4173/node_modules/.vite/deps/react-router-dom.js?v=41899178:4435
+[  253627ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  263637ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  273646ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  283661ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  293668ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  297776ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:4173/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=41899178:21608
+[  297785ms] [INFO] [Julien.IA API] VITE_API_BASE_URL absent; fallback vers http://127.0.0.1:8000. @ http://127.0.0.1:4173/src/lib/apiClient.ts:20
+[  297804ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  297805ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://127.0.0.1:4173/node_modules/.vite/deps/react-router-dom.js?v=41899178:4435
+[  297805ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://127.0.0.1:4173/node_modules/.vite/deps/react-router-dom.js?v=41899178:4435
+[  307821ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  314114ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:4173/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=41899178:21608
+[  314121ms] [INFO] [Julien.IA API] VITE_API_BASE_URL absent; fallback vers http://127.0.0.1:8000. @ http://127.0.0.1:4173/src/lib/apiClient.ts:20
+[  314140ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  314140ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://127.0.0.1:4173/node_modules/.vite/deps/react-router-dom.js?v=41899178:4435
+[  314140ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://127.0.0.1:4173/node_modules/.vite/deps/react-router-dom.js?v=41899178:4435
+[  324152ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  334169ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  344182ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  354191ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  364209ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  374221ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  384230ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  394235ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  404251ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  414265ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  424271ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  434277ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  444295ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  454304ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  464319ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  474335ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  484346ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  494362ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  504380ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  514395ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  524412ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  534419ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  544428ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  554440ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  564448ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  574464ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  584477ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  594483ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  604494ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  614511ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  624518ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  634527ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  644536ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  654543ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  664550ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  674567ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  684577ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  694585ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  704590ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  714602ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  724616ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  734632ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  744640ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  754653ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  764669ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  774688ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  784700ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  794713ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  804727ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  814736ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  824745ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  834753ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  844761ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  854775ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  864782ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  874793ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  884811ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  894821ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  904838ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  914849ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  924855ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  934873ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  944889ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  954901ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  964919ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  974928ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  984944ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[  994950ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[ 1004959ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[ 1014966ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[ 1024977ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[ 1034987ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[ 1044997ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[ 1055012ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[ 1065029ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[ 1075046ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[ 1085066ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[ 1095083ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[ 1105099ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[ 1115117ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[ 1125134ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[ 1135150ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[ 1145160ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[ 1155172ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[ 1165186ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[ 1175206ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[ 1185217ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[ 1195228ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[ 1205247ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[ 1215261ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[ 1225271ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[ 1235289ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
+[ 1245307ms] [INFO] [Julien.IA API] GET http://127.0.0.1:8000/api/health @ http://127.0.0.1:4173/src/lib/apiClient.ts:33
